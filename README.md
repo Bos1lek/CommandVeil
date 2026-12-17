@@ -2,6 +2,8 @@
 
 Block any command, from any plugin or from vanilla Minecraft, for your players. It takes effect immediately, with no reloads or restarts.
 
+**[⬇ Download the latest release](https://github.com/Bos1lek/CommandVeil/releases/latest)**
+
 Blocked commands act as if they don't exist. Players get the normal red "Unknown or incomplete command" message, and the commands disappear from their tab-complete.
 
 - Block one command, including all its aliases: `/block essentials fly`
@@ -19,7 +21,7 @@ Tested on Paper 26.3 with EssentialsX, FlectonePulse, SkinsRestorer, LuckPerms, 
 
 ## Installation
 
-1. Download `CommandVeil-<version>.jar` (or build it yourself, see below).
+1. Download `CommandVeil-<version>.jar` from the [Releases page](https://github.com/Bos1lek/CommandVeil/releases/latest) (or build it yourself, see below).
 2. Put it in your server's `plugins/` folder.
 3. Restart the server. Don't use `/reload`.
 4. Run `/block <plugin> <command>` in-game or from the console.
