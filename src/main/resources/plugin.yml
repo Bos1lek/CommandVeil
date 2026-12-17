@@ -1,0 +1,28 @@
+name: CommandVeil
+version: '${project.version}'
+main: dev.commandveil.CommandVeil
+api-version: '26.3'
+description: Block any plugin's (or vanilla) commands for players, instantly and without reloads.
+license: MIT
+
+commands:
+  block:
+    description: Block a command (or all commands) of a plugin.
+    usage: /block <plugin> <command|*>
+    permission: commandveil.admin
+  unblock:
+    description: Unblock a previously blocked command.
+    usage: /unblock <plugin> <command|*>
+    permission: commandveil.admin
+  blocklist:
+    description: Show blocked commands, or a plugin's commands.
+    usage: /blocklist [plugin]
+    permission: commandveil.admin
+
+permissions:
+  commandveil.admin:
+    description: Use /block, /unblock and /blocklist.
+    default: op
+  commandveil.bypass:
+    description: Blocked commands still work for this player and stay visible in tab-complete.
+    default: false

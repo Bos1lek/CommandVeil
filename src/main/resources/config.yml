@@ -1,0 +1,11 @@
+# CommandVeil configuration.
+#
+# Blocked commands. Managed with /block and /unblock, but you can edit it by hand
+# too (then restart the server).
+# Format: "plugin:command", or "plugin:*" to block every command of a plugin.
+# Use "minecraft" as the plugin name for vanilla commands, e.g. "minecraft:gamemode".
+blocked: []
+
+# Filled in automatically: owners of commands that a plugin registers only under a
+# bare name (no "plugin:command" form), e.g. "skin=skinsrestorer". No need to edit.
+bare-owners: []
